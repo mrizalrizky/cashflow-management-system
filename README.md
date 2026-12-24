@@ -88,4 +88,4 @@ export TEST_DATABASE_URL=postgresql://cashflow:cashflow_dev@localhost:5433/cashf
 - `0` bila API diakses langsung (pengembangan lokal).
 - `1` bila ada satu reverse proxy (Caddy/nginx) di depannya.
 
-Bila terlalu kecil, semua orang terbaca dari IP proxy yang sama dan berbagi satu batas percobaan login. Bila terlalu besar, klien bisa memalsukan IP-nya lewat header `X-Forwarded-For`.
+Bila terlalu kecil, semua orang terbaca dari IP proxy yang sama dan berbagi satu batas percobaan login. Bila terlalu besar, klien bisa memalsukan IP-nya lewat header `X-Forwarded-For`
